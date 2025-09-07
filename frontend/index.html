@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API JS</title>
+</head>
+<body>
+
+    <h1>Get Data</h1>
+
+    <button id="getDataBtn">Get Data</button>
+    <p id="result"></p>
+
+    <h1>Post Data</h1>
+    <form id="dataForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="number" id="age" placeholder="Age" required>
+        <input type="email" name="email" id="email" placeholder="Email" required>
+        <input type="number" name="phoneno" id="phoneno" placeholder="Phone No" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h1>Update Data</h1>
+
+    <form id="updatedataForm">
+        <input type="text" name="id" id="update_id" placeholder="ID" required>
+        <input type="text" id="updated_name" placeholder="Name" required>
+        <input type="number" id="updated_age" placeholder="Age" required>
+        <input type="email" name="email" id="updated_email" placeholder="Email" required>
+        <input type="number" name="phoneno" id="updated_phoneno" placeholder="Phone No" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h1>Delete Data</h1>
+
+    <form id="deleteForm">
+        <input type="text" name="id" id="delete_id" placeholder="ID" required>
+        <button type="submit">Delete</button>
+    </form>
+
+    
+</body>
+<script src="./script.js"></script>
+</html>
